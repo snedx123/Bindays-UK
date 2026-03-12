@@ -1,0 +1,84 @@
+Here’s a simple privacy policy you can use as a starting point. Replace youremail@example.com and hosting URL details as needed.
+
+BinDay – Privacy Policy
+Last updated: 17 March 2026
+
+This Privacy Policy explains how BinDay (“we”, “our”, “us”) collects, uses, and protects information when you use the BinDay mobile application (“the app”).
+
+By using BinDay, you agree to this Privacy Policy.
+
+1. Information we collect
+We designed BinDay to collect as little personal data as possible.
+
+Information you provide:
+
+Postcode – used to look up your council and bin schedule.
+Bin settings – e.g. which bins you track, collection days, custom bin names and colours.
+Reminder preferences – whether reminders are on or off.
+This information is stored locally on your device using Android’s storage (DataStore). We do not operate our own backend server for this data.
+
+Information from third parties:
+
+Postcodes.io – when you enter a postcode, the app calls the public api.postcodes.io service to find your local authority.
+Google Play Billing – when you make a purchase, Google provides us with basic purchase status (e.g. that a purchase was successful) but we never see your full payment details.
+We do not intentionally collect: your name, email address, phone number, or precise GPS location.
+
+2. How we use your information
+We use the information described above only to:
+
+Show your bin collection schedule in the app.
+Send local notifications reminding you to put bins out.
+Restore your settings if you reinstall or update the app on the same device.
+Verify and unlock in‑app purchases via Google Play Billing.
+We do not sell, rent, or share your data with advertisers.
+
+3. Where your data is stored
+Your postcode, bin settings, and reminder preferences are stored locally on your device.
+Some system-level data (e.g. purchase tokens) may be stored by Google Play as part of normal app distribution and billing.
+If you uninstall the app, the local data on your device is typically removed by Android.
+
+4. Third‑party services
+BinDay uses these third‑party services:
+
+Postcodes.io
+Used to look up your council from your postcode.
+Privacy: https://postcodes.io/privacy
+
+Google Play Services & Google Play Billing
+Used for app distribution, crash reporting (if enabled at system level), and handling purchases.
+Privacy: https://policies.google.com/privacy
+
+Council websites
+When you tap the council name, we open the relevant council website in your browser. Your interaction with those sites is governed by each council’s own privacy policy, not ours.
+
+5. Notifications
+BinDay can send push-style local notifications to remind you about bin collections.
+
+You control notifications in:
+The app’s settings (reminder toggle).
+Your device settings (Android notification permissions).
+We do not send marketing notifications, only bin‑related reminders.
+
+6. Children’s privacy
+BinDay is not specifically targeted at children, but it does not contain inappropriate content. We do not knowingly collect personal information from children.
+
+7. Your choices
+You can:
+
+Turn off reminders in the app.
+Stop all notifications via your device’s settings.
+Delete all local data by uninstalling the app from your device.
+Because we do not run a central user account system or cloud database, there is no central profile to delete.
+
+8. Security
+We take reasonable steps to protect information stored on your device and transferred to third‑party services, but:
+
+No system is completely secure.
+Network requests (e.g. to postcodes.io or Google Play) are sent over HTTPS, using their standard security.
+9. Changes to this policy
+We may update this Privacy Policy from time to time. Changes will be reflected in the app and/or on our website (if applicable), with a new “Last updated” date.
+
+10. Contact
+If you have any questions about this Privacy Policy or how BinDay handles data, please contact:
+
+Email: sneddoncalvin1@googlemail.com
